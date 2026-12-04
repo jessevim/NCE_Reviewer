@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PSHS NCE Abstract Reasoning — Interactive Answer Key &amp; Explanations</title>
+<script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=uStBzD1GOb6JbxI_A8Ietci1TC1jfuVNCFX4Z4OEs7rPjsrQVTxZ6sxGeAtytZLTk3_hZY2amlIqvhPWPlTRdcO2TgFddgs-HtS--Tb7GxQmZ_aRIHOt3OuJlyivX2z5vh2pBcJtmtitFm6hMvD6UVsC52vUcZaAHYQMjVxY_wi7a6P7bkxql3QrYJlUHSS-qbDD-O5McNMDSE9fD1QCoVE4BvcuMEn5juUMfGUcUCSIIPk25IpnmmAFWOvZjS03CxCytOvd0IEKt161khrlLTMJAg0MYVvYcRAcCkff0sZjSHG4r1Jpn_XBxANxwpEhtSkB2zHN5xF2c2IJ1fPuKNylcmcjlAC4U0Gg7drF31M" charset="UTF-8"></script><style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --primary: #1e3a8a;
+    --primary-hover: #1d4ed8;
+    --primary-soft: #eff6ff;
+    --accent: #0f766e;
+    --accent-soft: #f0fdfa;
+    --amber: #b45309;
+    --amber-soft: #fffbeb;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #475569;
+    --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+
+  header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+    color: #ffffff;
+    padding: 24px 20px;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.15);
+  }
+
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+
+  .header-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+    color: #dbeafe;
+    margin-top: 2px;
+  }
+
+  .test-switcher {
+    display: inline-flex;
+    background: rgba(15, 23, 42, 0.25);
+    padding: 4px;
+    border-radius: 8px;
+    gap: 4px;
+  }
+
+  .switch-btn {
+    border: none;
+    background: transparent;
+    color: #e2e8f0;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .switch-btn.active {
+    background: #ffffff;
+    color: var(--primary);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  }
+
+  .controls-bar {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+  }
+
+  .controls-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tab-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+
+  .tab-btn:hover {
+    border-color: #94a3b8;
+    color: var(--text);
+  }
+
+  .tab-btn.active {
+    background: var(--primary-soft);
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+
+  .action-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .search-input {
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    width: 210px;
+    outline: none;
+  }
+
+  .search-input:focus {
+    border-color: var(--primary);
+  }
+
+  .tool-btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+
+  .tool-btn:hover {
+    background: #f1f5f9;
+  }
+
+  .tool-btn.study-active {
+    background: var(--amber-soft);
+    border-color: #f59e0b;
+    color: var(--amber);
+  }
+
+  main {
+    padding: 24px 20px 48px;
+  }
+
+  .stats-banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    font-size: 0.88rem;
+    gap: 10px;
+  }
+
+  .badge-pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    background: var(--primary-soft);
+    color: var(--primary);
+  }
+
+  .section-block {
+    margin-bottom: 28px;
+  }
+
+  .section-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .card:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+    transform: translateY(-1px);
+  }
+
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .q-num {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+
+  .rule-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--muted);
+    background: #f1f5f9;
+    padding: 2px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 145px;
+  }
+
+  .ans-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 8px;
+    border-radius: 6px;
+    background: var(--primary);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.88rem;
+  }
+
+  .card.hidden-state .ans-pill {
+    background: #cbd5e1;
+    color: #475569;
+  }
+
+  .card.hidden-state .rule-tag {
+    filter: blur(4px);
+    user-select: none;
+  }
+
+  .explanation {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+    display: none;
+  }
+
+  .card.expanded .explanation {
+    display: block;
+  }
+
+  .explanation strong {
+    color: var(--accent);
+  }
+
+  .self-check {
+    margin-top: 8px;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+
+  .check-btn {
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .check-btn.got-it {
+    background: #dcfce7;
+    border-color: #22c55e;
+    color: #15803d;
+  }
+
+  .check-btn.review-it {
+    background: #fee2e2;
+    border-color: #ef4444;
+    color: #b91c1c;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+  }
+
+  @media print {
+    .controls-bar, .self-check {
+      display: none !important;
+    }
+    .explanation {
+      display: block !important;
+    }
+    .card {
+      break-inside: avoid;
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-row">
+    <div>
+      <h1>PSHS NCE Abstract Reasoning — Interactive Answer Key</h1>
+      <div class="subtitle">Part 4: Lesson-Classified Answer Keys &amp; Step-by-Step Visual Explanations</div>
+    </div>
+    <div class="test-switcher" role="tablist">
+      <button class="switch-btn active" id="btn-pre" onclick="setTest('pre')">Pre-Test (1–60)</button>
+      <button class="switch-btn" id="btn-post" onclick="setTest('post')">Post-Test (1–60)</button>
+    </div>
+  </div>
+</header>
+
+<div class="controls-bar">
+  <div class="container controls-inner">
+    <div class="tabs">
+      <button class="tab-btn active" data-lesson="all" onclick="setLesson('all')">All Lessons (60)</button>
+      <button class="tab-btn" data-lesson="scaling" onclick="setLesson('scaling')">Scaling &amp; Sizing (1–20)</button>
+      <button class="tab-btn" data-lesson="color" onclick="setLesson('color')">Color &amp; Shading (21–40)</button>
+      <button class="tab-btn" data-lesson="matrices" onclick="setLesson('matrices')">Matrices (41–60)</button>
+    </div>
+    <div class="action-group">
+      <input type="text" id="search-box" class="search-input" placeholder="Search item #, rule, or keyword..." oninput="render()">
+      <button class="tool-btn" id="btn-study" onclick="toggleStudyMode()">Quiz Mode: OFF</button>
+      <button class="tool-btn" id="btn-expand-all" onclick="toggleExpandAll()">Expand All</button>
+      <button class="tool-btn" onclick="window.print()">Print</button>
+    </div>
+  </div>
+</div>
+
+<main class="container">
+  <div class="stats-banner">
+    <div>
+      <strong id="active-title">Pre-Test Answer Key</strong> &bull;
+      <span id="visible-count">Showing 60 items</span>
+    </div>
+    <div>
+      Mastered: <span class="badge-pill" id="mastered-count">0 / 60</span>
+      &nbsp;|&nbsp;
+      Needs Review: <span class="badge-pill" style="background:#fef2f2;color:#b91c1c;" id="review-count">0</span>
+    </div>
+  </div>
+
+  <div id="content-root"></div>
+</main>
+
+<script>
+const DATA = {
+  pre: {"scaling": [{"q": 1, "ans": "C", "rule": "Monotonic Growth", "exp": "Increases by 1 size step with each frame."}, {"q": 2, "ans": "B", "rule": "Oscillating Size", "exp": "Alternates between Large and Small sizes."}, {"q": 3, "ans": "A", "rule": "Inverse Dual-Scaling", "exp": "Outer shape shrinks while the inner nested shape grows."}, {"q": 4, "ans": "B", "rule": "Multiplicative Subdivision", "exp": "Doubles the number of slices in each step."}, {"q": 5, "ans": "C", "rule": "Geometric Length Scaling", "exp": "Doubles in length across the sequence: 1, 2, 4, 8."}, {"q": 6, "ans": "A", "rule": "Aspect-Ratio Shift", "exp": "Height decreases while width simultaneously increases."}, {"q": 7, "ans": "B", "rule": "Constant Count + Shrinkage", "exp": "Element count stays at 3; size shrinks down to Tiny."}, {"q": 8, "ans": "C", "rule": "Interleaved Growth", "exp": "A Small figure separates steadily growing sizes: Medium, Large, Extra-Large."}, {"q": 9, "ans": "A", "rule": "Inverse Count & Size", "exp": "Element count increases by +1 while individual size shrinks by 1 step."}, {"q": 10, "ans": "A", "rule": "Shrink + Rotation", "exp": "Shrinks by 1 size step and rotates 90\u00b0 clockwise per step."}, {"q": 11, "ans": "A", "rule": "Synchronized Shrinkage", "exp": "Both outer and inner shapes shrink together by 1 step."}, {"q": 12, "ans": "B", "rule": "Stroke Weight Scaling", "exp": "Shape remains a pentagon, while border thickness increases by +1."}, {"q": 13, "ans": "B", "rule": "Geometric Halving", "exp": "Quantity/size halves at each step: 16, 8, 4, 2."}, {"q": 14, "ans": "A", "rule": "Boundary Inversion", "exp": "The inner small shape expands to become the outer large shape."}, {"q": 15, "ans": "A", "rule": "Opposing Pair Scaling", "exp": "The left figure shrinks while the right figure grows."}, {"q": 16, "ans": "B", "rule": "Anchor + Additive Growth", "exp": "Big cross stays constant at 1; small crosses increase by +1."}, {"q": 17, "ans": "C", "rule": "Paired Repetition", "exp": "Each size tier repeats twice before advancing to the next size."}, {"q": 18, "ans": "C", "rule": "Exponential Tripling", "exp": "Multiplies by 3 at each step: 2, 6, 18, 54."}, {"q": 19, "ans": "A", "rule": "Cyclic Stroke Shift", "exp": "Line thickness shifts inward cyclically across concentric layers."}, {"q": 20, "ans": "A", "rule": "Alphanumeric Shrinkage", "exp": "Alphabet advances sequentially (A\u2013E) while letter size shrinks."}], "color": [{"q": 21, "ans": "C", "rule": "Binary Alternation", "exp": "Alternates strictly between White and Black fills."}, {"q": 22, "ans": "B", "rule": "Tonal Gradient", "exp": "Progressive darkening across frames until reaching solid Black."}, {"q": 23, "ans": "C", "rule": "Orientation + Fill Flip", "exp": "Alternates between Black-Up and White-Down states."}, {"q": 24, "ans": "B", "rule": "Vertical Polarity Flip", "exp": "Top and Bottom shaded halves flip positions each step."}, {"q": 25, "ans": "A", "rule": "Clockwise Color Migration", "exp": "The black slice moves one sector clockwise per frame."}, {"q": 26, "ans": "B", "rule": "Nested Color Inversion", "exp": "Colors invert between the outer frame and inner shape."}, {"q": 27, "ans": "A", "rule": "Linear Shift & Wrap", "exp": "Black circle shifts 1 position right and wraps around from the end."}, {"q": 28, "ans": "C", "rule": "Hatching Orientation", "exp": "Shading pattern alternates between Vertical and Horizontal lines."}, {"q": 29, "ans": "B", "rule": "Additive Shading", "exp": "Adds 1 black petal per step around the figure."}, {"q": 30, "ans": "A", "rule": "4-Step Color Cycle", "exp": "Follows a 4-step shading cycle that restarts at White."}, {"q": 31, "ans": "B", "rule": "XOR Overlap Logic", "exp": "Overlapping black areas cancel out and turn white."}, {"q": 32, "ans": "A", "rule": "Triplet Inversion", "exp": "Alternates between B-W-B and W-B-W color triplets."}, {"q": 33, "ans": "A", "rule": "Quadrant Accumulation", "exp": "Adds 1 shaded quadrant per step until all 4 quadrants are shaded."}, {"q": 34, "ans": "B", "rule": "3-Frame Repeating Motif", "exp": "Color sequence repeats the pattern: White, Black, Black."}, {"q": 35, "ans": "A", "rule": "Ring Alternation", "exp": "Alternates the fill colors of the concentric rings."}, {"q": 36, "ans": "B", "rule": "Paired Shading + Sides", "exp": "Shading changes every 2 shapes (Striped, Black, White) while polygon sides increase by +1."}, {"q": 37, "ans": "A", "rule": "Left Positional Shift", "exp": "All colors shift 1 position to the left in each step."}, {"q": 38, "ans": "B", "rule": "Fill-Border Swap", "exp": "Interior fill color and exterior border color swap roles."}, {"q": 39, "ans": "B", "rule": "Zero-Sum Color Exchange", "exp": "White elements decrease by -2 while Black elements increase by +2."}, {"q": 40, "ans": "C", "rule": "3-Step Texture Cycle", "exp": "Cycles continuously through Black, White, and Striped."}], "matrices": [{"q": 41, "ans": "B", "rule": "Latin Square (Shapes)", "exp": "Sudoku rule: each row and column requires one Circle, Square, and Triangle."}, {"q": 42, "ans": "B", "rule": "2D Additive Dots", "exp": "Adds +1 dot moving left-to-right across rows and top-to-bottom down columns."}, {"q": 43, "ans": "C", "rule": "Row-Wise Gradient", "exp": "Shading progresses White \u2192 Gray \u2192 Black across each row."}, {"q": 44, "ans": "B", "rule": "Visual Superposition", "exp": "Column 1 + Column 2 overlays into Column 3 (+ and X combine to form *)."}, {"q": 45, "ans": "C", "rule": "Row-Wise Shrinkage", "exp": "Size steps down from Large \u2192 Medium \u2192 Small across each row."}, {"q": 46, "ans": "D", "rule": "Column-Wise Reflection", "exp": "Arrows point in the opposite direction across columns."}, {"q": 47, "ans": "B", "rule": "Count + Shading Alternation", "exp": "Count progresses 1, 2, 3 while shading alternates Black, White, Black."}, {"q": 48, "ans": "B", "rule": "Region Union", "exp": "Column 1 + Column 2 merges both shaded regions into Column 3."}, {"q": 49, "ans": "C", "rule": "Nested Pair Distribution", "exp": "Each row must contain all 3 unique nested shape pairs."}, {"q": 50, "ans": "A", "rule": "2D Polygon Progression", "exp": "Adds +1 polygon side across rows and +1 side down columns."}, {"q": 51, "ans": "B", "rule": "Latin Square (Size/Shade)", "exp": "Sudoku rule across all 3 size and shading combinations."}, {"q": 52, "ans": "C", "rule": "Column Subtraction", "exp": "Column 1 minus Column 2 equals Column 3 (6 \u2212 4 = 2)."}, {"q": 53, "ans": "A", "rule": "Dual-Rule Row Shift", "exp": "Shading darkens to Black while internal lines increase by +1 across the row."}, {"q": 54, "ans": "C", "rule": "Inverse Size & Color", "exp": "Small Black figures transform into Large White figures across columns."}, {"q": 55, "ans": "A", "rule": "2D Clockwise Rotation", "exp": "Rotates 90\u00b0 clockwise moving across rows and down columns."}, {"q": 56, "ans": "C", "rule": "Outer Shape Cancellation", "exp": "The common outer shape cancels out between columns, leaving only the inner shape."}, {"q": 57, "ans": "A", "rule": "Multi-Attribute Matrix", "exp": "Row 3 needs count 2 and size Medium; shading alternates Black \u2192 White \u2192 Black, yielding A (2 Medium Black). Note: Corrects typo in raw key."}, {"q": 58, "ans": "B", "rule": "Sequential Letters + Parity", "exp": "Letters A\u2013I run in order; shading alternates White/Black (White on A, C, E, G, I)."}, {"q": 59, "ans": "C", "rule": "Static Frame + Inner Transform", "exp": "Outer shape stays Diamond while the inner shape grows Large and turns Black."}, {"q": 60, "ans": "A", "rule": "Row-Wise Color Balance", "exp": "Black count decreases by 1 while White count increases by 1 across rows."}]},
+  post: {"scaling": [{"q": 1, "ans": "B", "rule": "Monotonic Shrinkage", "exp": "Shrinks by 1 size step with each frame."}, {"q": 2, "ans": "C", "rule": "Oscillating Size", "exp": "Alternates between Small and Large sizes."}, {"q": 3, "ans": "A", "rule": "Inverse Dual-Scaling", "exp": "Inner nested shape grows while the outer frame shrinks."}, {"q": 4, "ans": "B", "rule": "Multiplicative Parts", "exp": "Doubles the number of component parts at each step."}, {"q": 5, "ans": "C", "rule": "Geometric Height Scaling", "exp": "Doubles in vertical height across the sequence: 3, 6, 12, 24."}, {"q": 6, "ans": "A", "rule": "Horizontal Compression", "exp": "Horizontally compressed step-by-step into a tall vertical oval."}, {"q": 7, "ans": "B", "rule": "Inverse Count & Size", "exp": "Element count increases by +1 while individual size shrinks by 1 step."}, {"q": 8, "ans": "C", "rule": "3-Step Size Cycle", "exp": "Follows a repeating 3-step cycle: Large, Small, Medium."}, {"q": 9, "ans": "A", "rule": "Decrement Count + Growth", "exp": "Element count decreases by -1 while individual size grows by 1 step."}, {"q": 10, "ans": "A", "rule": "Growth + Rotation", "exp": "Grows by 1 size step and rotates 90\u00b0 clockwise per step."}, {"q": 11, "ans": "A", "rule": "Synchronized Growth", "exp": "Both outer and inner shapes grow together by 1 step."}, {"q": 12, "ans": "B", "rule": "Border Thinning", "exp": "Border thickness decreases by -1px in each frame."}, {"q": 13, "ans": "B", "rule": "Geometric Division by 3", "exp": "Divides by 3 at each step: 27, 9, 3, 1."}, {"q": 14, "ans": "A", "rule": "Dual-Object Size Swap", "exp": "The sizes of the two objects swap back and forth."}, {"q": 15, "ans": "A", "rule": "Vertical Pair Opposition", "exp": "The top figure grows while the bottom figure shrinks."}, {"q": 16, "ans": "B", "rule": "Dual Anchor + Additive", "exp": "Large figures stay constant at 2; small figures increase by +1."}, {"q": 17, "ans": "B", "rule": "Triangular Repetition", "exp": "Small repeats 1\u00d7, Medium 2\u00d7, Large 3\u00d7, so the next step starts Extra-Large."}, {"q": 18, "ans": "B", "rule": "Arithmetic Side Growth", "exp": "Side length increases by +2 each step: 1, 3, 5, 7, 9."}, {"q": 19, "ans": "A", "rule": "Cyclic Stroke Shift", "exp": "Line thickness shifts cyclically across the figure's borders."}, {"q": 20, "ans": "A", "rule": "Shape-Size Permutation", "exp": "The three size tiers rotate among the 3 distinct shapes."}], "color": [{"q": 21, "ans": "B", "rule": "Binary Alternation", "exp": "Alternates strictly between Black and White fills."}, {"q": 22, "ans": "B", "rule": "Tonal Lightening", "exp": "Progressive lightening across frames until reaching pure White."}, {"q": 23, "ans": "C", "rule": "Lateral Polarity Swap", "exp": "Alternates between White-Left and Black-Right shading."}, {"q": 24, "ans": "A", "rule": "Horizontal Polarity Flip", "exp": "Left and Right shaded halves flip positions each step."}, {"q": 25, "ans": "B", "rule": "Counter-Clockwise Rotation", "exp": "The black quadrant moves counter-clockwise around the center."}, {"q": 26, "ans": "A", "rule": "Nested Color Inversion", "exp": "Inner and outer shape colors invert on each step."}, {"q": 27, "ans": "B", "rule": "Rightward Grid Shift", "exp": "The black square shifts 1 position to the right per frame."}, {"q": 28, "ans": "C", "rule": "Diagonal Hatch Alternation", "exp": "Alternates between forward-slash (/) and backslash (\\) shading."}, {"q": 29, "ans": "A", "rule": "Subtractive Shading", "exp": "Subtracts 1 black petal per step around the figure."}, {"q": 30, "ans": "B", "rule": "4-Step Color Cycle", "exp": "Follows a 4-step shading cycle that restarts at Black."}, {"q": 31, "ans": "B", "rule": "AND Overlap Logic", "exp": "Only overlapping black regions stay black; with no overlap, nothing turns black."}, {"q": 32, "ans": "A", "rule": "Triplet Inversion", "exp": "Alternates between B-W-B and W-B-W color triplets."}, {"q": 33, "ans": "A", "rule": "Full-Circle Reset", "exp": "Resets back to 0 black slices immediately after reaching a full black circle."}, {"q": 34, "ans": "B", "rule": "3-Frame Repeating Motif", "exp": "Color sequence repeats the pattern: Black, Black, White."}, {"q": 35, "ans": "A", "rule": "Ring Alternation", "exp": "Alternates the fill colors of the concentric rings."}, {"q": 36, "ans": "B", "rule": "Paired Shading Cycle", "exp": "Shading changes every 2 shapes through Dotted, White, and Black."}, {"q": 37, "ans": "A", "rule": "3-Step Order Restoration", "exp": "A 3-step cyclic shift returns the colors to their exact starting order."}, {"q": 38, "ans": "B", "rule": "Fill-Border Pattern Swap", "exp": "Interior fill pattern and exterior border pattern swap roles."}, {"q": 39, "ans": "B", "rule": "Double-Slice Addition", "exp": "Adds +2 black slices per step around the circle."}, {"q": 40, "ans": "C", "rule": "3-Step Texture Cycle", "exp": "Cycles continuously through Striped, Black, and White."}], "matrices": [{"q": 41, "ans": "B", "rule": "Latin Square (Symbols)", "exp": "Sudoku rule: Row 3 is missing the Moon symbol."}, {"q": 42, "ans": "B", "rule": "Row-Wise +2 Triangles", "exp": "Adds +2 triangles moving left-to-right across each row."}, {"q": 43, "ans": "C", "rule": "Row-Wise Expansion", "exp": "Size steps up from Small \u2192 Medium \u2192 Large across each row."}, {"q": 44, "ans": "B", "rule": "Visual Superposition", "exp": "Column 1 + Column 2 overlays into Column 3."}, {"q": 45, "ans": "C", "rule": "Row-Wise Lightening", "exp": "Shading progresses Black \u2192 Striped \u2192 White across each row."}, {"q": 46, "ans": "C", "rule": "Inverse Size & Color", "exp": "Large Black figures transform into Small White figures across columns."}, {"q": 47, "ans": "B", "rule": "Count + Shading Alternation", "exp": "Count progresses 1, 2, 3 while shading alternates White, Black, White."}, {"q": 48, "ans": "B", "rule": "Geometric Frame Assembly", "exp": "Merging 2 vertical bars + 2 horizontal bars forms a closed 4-sided square frame."}, {"q": 49, "ans": "A", "rule": "2D Clockwise Dot Orbit", "exp": "The dot rotates clockwise across rows and down columns."}, {"q": 50, "ans": "B", "rule": "Row-Wise Side Subtraction", "exp": "Subtracts -2 sides moving across rows: 9, 7, 5."}, {"q": 51, "ans": "B", "rule": "Latin Square (Size/Shade)", "exp": "Sudoku rule: Row 3 is missing the Medium Gray figure."}, {"q": 52, "ans": "C", "rule": "Column Addition", "exp": "Column 1 plus Column 2 equals Column 3 (3 + 4 = 7)."}, {"q": 53, "ans": "A", "rule": "Dual-Rule Row Expansion", "exp": "Shape grows to Large while star count increases by +1 across the row."}, {"q": 54, "ans": "C", "rule": "Column Inversion + Lines", "exp": "White turns to Black while internal lines increase by +1 down columns."}, {"q": 55, "ans": "A", "rule": "2D Clockwise Rotation", "exp": "Rotates 90\u00b0 clockwise moving across rows and down columns."}, {"q": 56, "ans": "C", "rule": "Outer Shape Cancellation", "exp": "The common outer Hexagon cancels out, leaving the inner Triangle."}, {"q": 57, "ans": "B", "rule": "Multi-Attribute Matrix", "exp": "Row 3 needs count 2 and size Medium; shading alternates White \u2192 Black \u2192 White, yielding B (2 Medium White)."}, {"q": 58, "ans": "B", "rule": "Sequential Numbers + Parity", "exp": "Numbers 1\u20139 run in order; odd numbers are Black and even numbers are White."}, {"q": 59, "ans": "C", "rule": "Static Frame + Inner Shrink", "exp": "Outer shape stays Square while the inner shape shrinks to Small and turns White."}, {"q": 60, "ans": "A", "rule": "Row-Wise Color Balance", "exp": "White count increases by +1 while Black count decreases by -1 across rows."}]}
+};
+
+const LESSON_META = [
+  { key: "scaling", title: "Lesson 1: Scaling & Sizing (Items 1–20)" },
+  { key: "color", title: "Lesson 2: Color & Shading Changes (Items 21–40)" },
+  { key: "matrices", title: "Lesson 3: Matrices / Grid Completion (Items 41–60)" }
+];
+
+let currentTest = "pre";
+let currentLesson = "all";
+let studyMode = false;
+let allExpanded = false;
+const expandedSet = new Set();
+const statusMap = {}; // key: "pre-1" -> "got" | "review"
+
+function setTest(testKey) {
+  currentTest = testKey;
+  document.getElementById("btn-pre").classList.toggle("active", testKey === "pre");
+  document.getElementById("btn-post").classList.toggle("active", testKey === "post");
+  document.getElementById("active-title").textContent = testKey === "pre" ? "Pre-Test Answer Key" : "Post-Test Answer Key";
+  render();
+}
+
+function setLesson(lessonKey) {
+  currentLesson = lessonKey;
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.lesson === lessonKey);
+  });
+  render();
+}
+
+function toggleStudyMode() {
+  studyMode = !studyMode;
+  const btn = document.getElementById("btn-study");
+  btn.textContent = studyMode ? "Quiz Mode: ON (Click card to reveal)" : "Quiz Mode: OFF";
+  btn.classList.toggle("study-active", studyMode);
+  if (studyMode) {
+    allExpanded = false;
+    expandedSet.clear();
+    document.getElementById("btn-expand-all").textContent = "Expand All";
+  }
+  render();
+}
+
+function toggleExpandAll() {
+  allExpanded = !allExpanded;
+  const btn = document.getElementById("btn-expand-all");
+  btn.textContent = allExpanded ? "Collapse All" : "Expand All";
+  expandedSet.clear();
+  if (allExpanded) {
+    LESSON_META.forEach(m => {
+      DATA[currentTest][m.key].forEach(item => {
+        expandedSet.add(`${currentTest}-${item.q}`);
+      });
+    });
+  }
+  render();
+}
+
+function toggleCard(id) {
+  if (expandedSet.has(id)) {
+    expandedSet.delete(id);
+  } else {
+    expandedSet.add(id);
+  }
+  render();
+}
+
+function setStatus(e, id, state) {
+  e.stopPropagation();
+  if (statusMap[id] === state) {
+    delete statusMap[id];
+  } else {
+    statusMap[id] = state;
+  }
+  updateCounters();
+  render();
+}
+
+function updateCounters() {
+  let mastered = 0;
+  let review = 0;
+  for (let q = 1; q <= 60; q++) {
+    const st = statusMap[`${currentTest}-${q}`];
+    if (st === "got") mastered++;
+    if (st === "review") review++;
+  }
+  document.getElementById("mastered-count").textContent = `${mastered} / 60`;
+  document.getElementById("review-count").textContent = review;
+}
+
+function render() {
+  const query = document.getElementById("search-box").value.trim().toLowerCase();
+  const root = document.getElementById("content-root");
+  root.innerHTML = "";
+  let totalVisible = 0;
+
+  const sectionsToRender = currentLesson === "all"
+    ? LESSON_META
+    : LESSON_META.filter(m => m.key === currentLesson);
+
+  sectionsToRender.forEach(sec => {
+    const items = DATA[currentTest][sec.key].filter(item => {
+      if (!query) return true;
+      return (
+        String(item.q) === query ||
+        `#${item.q}`.includes(query) ||
+        item.rule.toLowerCase().includes(query) ||
+        item.exp.toLowerCase().includes(query) ||
+        item.ans.toLowerCase() === query
+      );
+    });
+
+    if (items.length === 0) return;
+    totalVisible += items.length;
+
+    const sectionEl = document.createElement("div");
+    sectionEl.className = "section-block";
+    sectionEl.innerHTML = `<div class="section-title">${sec.title}</div>`;
+
+    const gridEl = document.createElement("div");
+    gridEl.className = "grid";
+
+    items.forEach(item => {
+      const uid = `${currentTest}-${item.q}`;
+      const isExpanded = expandedSet.has(uid);
+      const isHidden = studyMode && !isExpanded;
+      const st = statusMap[uid] || "";
+
+      const card = document.createElement("div");
+      card.className = `card ${isExpanded ? "expanded" : ""} ${isHidden ? "hidden-state" : ""}`;
+      card.onclick = () => toggleCard(uid);
+
+      card.innerHTML = `
+        <div class="card-top">
+          <span class="q-num">Item #${item.q}</span>
+          <span class="rule-tag" title="${item.rule}">${item.rule}</span>
+          <span class="ans-pill">${isHidden ? "?" : item.ans}</span>
+        </div>
+        <div class="explanation">
+          <strong>Rule: ${item.rule}</strong><br>
+          ${item.exp}
+          <div class="self-check">
+            <span>Self-check:</span>
+            <button class="check-btn ${st === "got" ? "got-it" : ""}" onclick="setStatus(event, '${uid}', 'got')">Mastered</button>
+            <button class="check-btn ${st === "review" ? "review-it" : ""}" onclick="setStatus(event, '${uid}', 'review')">Review</button>
+          </div>
+        </div>
+      `;
+      gridEl.appendChild(card);
+    });
+
+    sectionEl.appendChild(gridEl);
+    root.appendChild(sectionEl);
+  });
+
+  if (totalVisible === 0) {
+    root.innerHTML = `<div class="empty-state">No items match "<strong>${query}</strong>". Try clearing your search filter.</div>`;
+  }
+
+  document.getElementById("visible-count").textContent = `Showing ${totalVisible} item${totalVisible === 1 ? "" : "s"}`;
+  updateCounters();
+}
+
+render();
+</script>
+</body>
+</html>
